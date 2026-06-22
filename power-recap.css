@@ -1,0 +1,90 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: #f0f8ff; /* Soft blue */
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  text-align: center;
+  color: #333333;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+/* Style h1 */
+h1 {
+  font-size: 2.5rem;
+  color: #1e88e5;
+  margin-bottom: 20px;
+}
+
+/* Style h3 */
+h3 {
+  margin-top: 30px;
+  color: #444444;
+}
+
+/* Style p */
+p {
+  font-size: 1.1rem;
+  margin: 10px 0;
+}
+/* Animal image */
+.animal {
+  margin-top: 15px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Style search input */
+#searchInput {
+  padding: 10px;
+  width: 80%;
+  border: 2px solid #90caf9;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  font-size: 1rem;
+}
+
+/* Button styling */
+#searchButton {
+  padding: 10px 20px;
+  background-color: #42a5f5;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+/* Add hover to button */
+#searchButton:hover {
+  background-color: #1e88e5;
+}
+
+/* Result paragraph */
+#searchResult {
+  margin-top: 15px;
+  font-style: italic;
+  color: #666666;
+}
+
+/*list-style-type: none; removes the bullet points.
+padding-left: 0; removes the default left indentation*/
+ul {
+  list-style-type: none;
+  padding-left: 0;
+}
+/* === Individual Circle Style === */
+.falling-circles {
+  position: static;
+  top: 100px;
+  border-radius: 50%;
+  background-color: rgba(44, 110, 222, 0.667);
+  animation-name: fall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
